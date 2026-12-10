@@ -32,3 +32,4 @@ Before coming to Penn State, I completed my B.S. in Mathematics and Applied Math
 Outside of research, I am an avid classical music listener. I'm a devoted audience of [Augustin Hadelich](https://augustinhadelich.com/) and [Krystian Zimerman](https://en.wikipedia.org/wiki/Krystian_Zimerman). I write literary fiction in Chinese, and am a faithful reader of [Kazuo Ishiguro](https://en.wikipedia.org/wiki/Kazuo_Ishiguro). I also raised two tuxedo cats from six weeks old, and they are now family.
 
 <p class="cv-note">My full CV is available upon request.</p>
+<p class="cv-note">Last updated: December 10, 2026</p>
